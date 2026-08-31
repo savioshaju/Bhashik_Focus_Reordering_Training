@@ -1,0 +1,23 @@
+{
+  "train_file": "Datasets/train.json",
+  "dev_file": "Datasets/dev.json",
+  "test_file": "Datasets/test.json",
+  "model_name": "ai4bharat/IndicBART",
+  "cache_dir": "G:\\My Drive\\C cache",
+  "output_dir": "models/bhashik_focus_reorderer",
+  "checkpoints_dir": "checkpoints",
+  "results_dir": "results",
+  "logs_dir": "logs",
+  "batch_size": 16,
+  "eval_batch_size": 16,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "epochs": 12,
+  "gradient_accumulation_steps": 1,
+  "max_length": 64,
+  "patience": 3,
+  "num_beams": 4,
+  "seed": 42,
+  "dry_run": false,
+  "test_mode": false
+}

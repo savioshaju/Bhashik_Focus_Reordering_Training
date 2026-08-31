@@ -1,0 +1,142 @@
+{
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.2759,
+      "dev_loss": 0.4722,
+      "dev_exact_match": 0.72,
+      "dev_token_overlap": 81.09
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3644,
+      "dev_loss": 0.1739,
+      "dev_exact_match": 30.22,
+      "dev_token_overlap": 84.74
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1857,
+      "dev_loss": 0.0838,
+      "dev_exact_match": 57.55,
+      "dev_token_overlap": 88.76
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1108,
+      "dev_loss": 0.0511,
+      "dev_exact_match": 68.35,
+      "dev_token_overlap": 90.24
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0581,
+      "dev_loss": 0.0269,
+      "dev_exact_match": 69.78,
+      "dev_token_overlap": 91.13
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0327,
+      "dev_loss": 0.0049,
+      "dev_exact_match": 94.24,
+      "dev_token_overlap": 99.09
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0145,
+      "dev_loss": 0.0008,
+      "dev_exact_match": 93.53,
+      "dev_token_overlap": 98.89
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0093,
+      "dev_loss": 0.0005,
+      "dev_exact_match": 92.09,
+      "dev_token_overlap": 98.21
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.0064,
+      "dev_loss": 0.0003,
+      "dev_exact_match": 94.24,
+      "dev_token_overlap": 98.88
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.0053,
+      "dev_loss": 0.0004,
+      "dev_exact_match": 94.96,
+      "dev_token_overlap": 98.76
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.0055,
+      "dev_loss": 0.0009,
+      "dev_exact_match": 97.12,
+      "dev_token_overlap": 99.6
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.0057,
+      "dev_loss": 0.0003,
+      "dev_exact_match": 96.4,
+      "dev_token_overlap": 99.51
+    }
+  ],
+  "best_dev_em": 97.12,
+  "test_metrics": {
+    "eval_loss": 0.0002,
+    "exact_match_accuracy": 100.0,
+    "avg_token_overlap": 100.0,
+    "total_evaluated": 147,
+    "transformation_breakdown": {
+      "CONSTITUENT_FRONTING": {
+        "count": 39,
+        "exact_match_accuracy": 100.0,
+        "avg_token_overlap": 100.0
+      },
+      "IN_SITU_CLEFT_MORPHOLOGY_ONLY": {
+        "count": 51,
+        "exact_match_accuracy": 100.0,
+        "avg_token_overlap": 100.0
+      },
+      "POST_VERBAL_CLEFT_WITH_MOVEMENT": {
+        "count": 57,
+        "exact_match_accuracy": 100.0,
+        "avg_token_overlap": 100.0
+      }
+    },
+    "semantic_role_breakdown": {
+      "AGENT": {
+        "count": 26,
+        "exact_match_accuracy": 100.0
+      },
+      "BENEFICIARY": {
+        "count": 1,
+        "exact_match_accuracy": 100.0
+      },
+      "LOCATION": {
+        "count": 39,
+        "exact_match_accuracy": 100.0
+      },
+      "PATIENT": {
+        "count": 15,
+        "exact_match_accuracy": 100.0
+      },
+      "RECIPIENT": {
+        "count": 3,
+        "exact_match_accuracy": 100.0
+      },
+      "THEME": {
+        "count": 24,
+        "exact_match_accuracy": 100.0
+      },
+      "TIME": {
+        "count": 39,
+        "exact_match_accuracy": 100.0
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "eval_loss": 0.0002,
+  "exact_match_accuracy": 100.0,
+  "avg_token_overlap": 100.0,
+  "total_evaluated": 147,
+  "transformation_breakdown": {
+    "CONSTITUENT_FRONTING": {
+      "count": 39,
+      "exact_match_accuracy": 100.0,
+      "avg_token_overlap": 100.0
+    },
+    "IN_SITU_CLEFT_MORPHOLOGY_ONLY": {
+      "count": 51,
+      "exact_match_accuracy": 100.0,
+      "avg_token_overlap": 100.0
+    },
+    "POST_VERBAL_CLEFT_WITH_MOVEMENT": {
+      "count": 57,
+      "exact_match_accuracy": 100.0,
+      "avg_token_overlap": 100.0
+    }
+  },
+  "semantic_role_breakdown": {
+    "AGENT": {
+      "count": 26,
+      "exact_match_accuracy": 100.0
+    },
+    "BENEFICIARY": {
+      "count": 1,
+      "exact_match_accuracy": 100.0
+    },
+    "LOCATION": {
+      "count": 39,
+      "exact_match_accuracy": 100.0
+    },
+    "PATIENT": {
+      "count": 15,
+      "exact_match_accuracy": 100.0
+    },
+    "RECIPIENT": {
+      "count": 3,
+      "exact_match_accuracy": 100.0
+    },
+    "THEME": {
+      "count": 24,
+      "exact_match_accuracy": 100.0
+    },
+    "TIME": {
+      "count": 39,
+      "exact_match_accuracy": 100.0
+    }
+  }
+}
